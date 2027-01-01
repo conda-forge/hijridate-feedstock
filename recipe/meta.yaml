@@ -1,5 +1,5 @@
 {% set name = "hijridate" %}
-{% set version = "2.7.0" %}
+{% set version = "2.8.0" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6fcf1a99f5894ef33f4a475cec765f3c41fd64535742673dad829740b5c1abee
+  sha256: e955de02b382421f70a68d93df63dedb7c5e0c09f70d94ea83723ffdb4cf897f
 
 build:
   number: 0
